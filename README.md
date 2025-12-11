@@ -22,9 +22,9 @@ The project follows a **Microservices Architecture** to ensure scalability and m
 
 ```mermaid
 graph TD
-    User[User Mobile App] -->|HTTPS / REST| Gateway[Chatbot Service (Gateway)]
-    Gateway -->|Query Stock| MCPA[MCP A - Service Query]
-    Gateway -->|Create Order| MCPB[MCP B - Service Modify]
+    User["User Mobile App"] -->|HTTPS / REST| Gateway["Chatbot Service (Gateway)"]
+    Gateway -->|Query Stock| MCPA["MCP A - Service Query"]
+    Gateway -->|Create Order| MCPB["MCP B - Service Modify"]
     
     subgraph Frontend
     User
